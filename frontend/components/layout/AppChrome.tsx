@@ -25,10 +25,10 @@ export function AppChrome({ children }: { children: React.ReactNode }) {
               className="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-container text-sm font-bold text-primary"
               aria-hidden
             >
-              P
+              C
             </span>
             <span className="font-display text-lg font-bold tracking-display text-on-surface">
-              Purist CRM
+              Curebound
             </span>
           </Link>
           <div className="hidden items-center gap-8 md:flex">
@@ -49,34 +49,11 @@ export function AppChrome({ children }: { children: React.ReactNode }) {
               );
             })}
           </div>
-          <div
-            className="flex h-9 w-9 items-center justify-center rounded-full text-on-surface/60"
-            aria-hidden
-          >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width={24}
-              height={24}
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth={1.5}
-            >
-              <circle cx="12" cy="8" r="4" />
-              <path d="M4 20c0-4 4-6 8-6s8 2 8 6" />
-            </svg>
-          </div>
         </div>
       </nav>
 
       <div className="flex min-h-0 flex-1">
         <aside className="sticky top-[72px] hidden h-[calc(100dvh-72px)] w-64 shrink-0 flex-col gap-1 bg-surface-low pb-6 pt-8 md:flex">
-          <div className="mb-8 flex flex-col gap-1 px-6">
-            <p className="text-sm font-bold text-on-surface">Data Architect</p>
-            <p className="text-xs font-medium text-on-surface/60">
-              Enterprise Tier
-            </p>
-          </div>
           <nav className="flex flex-col gap-1 px-2" aria-label="Workflow">
             <SidebarLink
               href="/upload"

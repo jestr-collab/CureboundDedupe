@@ -102,7 +102,7 @@ export default function ExportPage() {
               type="button"
               onClick={downloadReviewed}
               disabled={!hasPairs}
-              className="rounded-xl bg-[linear-gradient(145deg,#0053db_0%,#0048c1_100%)] px-6 py-3 text-sm font-semibold text-on-primary shadow-lg shadow-primary/10 transition-opacity hover:opacity-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary/40 disabled:cursor-not-allowed disabled:opacity-45 sm:min-w-[240px]"
+              className="rounded-xl bg-gradient-to-br from-primary to-primary-dim px-6 py-3 text-sm font-semibold text-on-primary shadow-lg shadow-primary/10 transition-opacity hover:opacity-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary/40 disabled:cursor-not-allowed disabled:opacity-45 sm:min-w-[240px]"
             >
               Download reviewed decisions CSV
             </button>

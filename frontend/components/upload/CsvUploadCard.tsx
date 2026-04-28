@@ -150,7 +150,7 @@ export function CsvUploadCard() {
         type="button"
         onClick={handlePrimaryClick}
         disabled={loading || isParsing}
-        className="mt-8 inline-flex items-center justify-center gap-2 rounded-xl bg-[linear-gradient(145deg,#0053db_0%,#0048c1_100%)] px-8 py-3 text-sm font-semibold text-on-primary shadow-lg shadow-primary/10 transition-transform hover:opacity-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary/40 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
+        className="mt-8 inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-br from-primary to-primary-dim px-8 py-3 text-sm font-semibold text-on-primary shadow-lg shadow-primary/10 transition-transform hover:opacity-[0.97] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary/40 enabled:active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60"
       >
         {loading || isParsing ? (
           <>
