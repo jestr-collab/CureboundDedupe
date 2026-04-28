@@ -1,0 +1,4 @@
+record_id,first_name,last_name,email,phone,address,zip
+1,Steven,Smith,steve@gmail.com,5551234567,123 Main St,92101
+2,Steve,Smith,steve@gmail.com,(555) 123-4567,123 Main Street,92101
+3,John,Doe,john@gmail.com,5559999999,999 Oak Rd,92000
