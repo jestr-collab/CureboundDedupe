@@ -18,8 +18,9 @@ app.add_middleware(
     allow_origins=[
         "http://127.0.0.1:3000",
         "http://localhost:3000",
+        "https://jestr-collab.github.io",
     ],
-    allow_origin_regex=r"^http://(localhost|127\.0\.0\.1):\d+$",
+    allow_origin_regex=r"^http://(localhost|127\.0\.0\.1):\d+$|^https://jestr-collab\.github\.io$",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
